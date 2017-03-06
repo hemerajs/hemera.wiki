@@ -1,5 +1,4 @@
 # Table of contents
-=================
 
   * [Prerequisites](#prerequisites)
   * [Installing](#installing)
